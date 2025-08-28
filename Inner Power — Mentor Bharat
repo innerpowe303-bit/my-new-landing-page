@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inner Power with Mentor Bharat</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+      font-weight: bold;
+    }
+
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.2rem;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .hero-left {
+      flex: 1;
+      min-width: 280px;
+      padding: 20px;
+    }
+
+    .hero-left h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .hero-left p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .hero-right {
+      flex: 1;
+      min-width: 280px;
+      padding: 20px;
+    }
+
+    .hero-right img {
+      max-width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .cta {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .cta a {
+      background: #ff9800;
+      color: white;
+      padding: 15px 25px;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 1.2rem;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      transition: background 0.3s;
+    }
+
+    .cta a:hover {
+      background: #e68900;
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 20px;
+      text-align: center;
+      font-size: 1rem;
+    }
+
+    footer a {
+      color: #ff9800;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Inner Power with Mentor Bharat</h1>
+    <p>Discover Healing • Transformation • Manifestation</p>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+      <h2>Welcome!</h2>
+      <p>
+        I help you unlock your Inner Power through<br>
+        Ho'oponopono, EFT & Manifestation practices.<br><br>
+        Together, we will heal your past, create new energy,<br>
+        and attract abundance in Health, Career, Relationships, and Money.
+      </p>
+      <div class="cta">
+        <a href="tel:+917021376340">Call Me Now</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <img src="mentor-photo.jpg" alt="Mentor Bharat" />
+    </div>
+  </section>
+
+  <footer>
+    <p>📞 Contact: <a href="tel:+917021376340">7021376340</a></p>
+    <p>📧 Email: <a href="mailto:innerpower963@gmail.com">innerpower963@gmail.com</a></p>
+    <p>© 2025 Inner Power with Mentor Bharat</p>
+  </footer>
+
+</body>
+</html>
